@@ -1,0 +1,37 @@
+.logoContainer {
+    position: relative;
+    width: 100px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 10px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    overflow: hidden;
+    border-radius: 50%;
+}
+
+.logoContainer:hover {
+    transform: scale(1.05);
+}
+
+.logo {
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    object-position: center;
+    transition: all 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+    border-radius: 50%;
+}
+
+.active {
+    opacity: 1;
+    transform: scale(1);
+}
+
+.inactive {
+    opacity: 0;
+    transform: scale(0.95);
+} 

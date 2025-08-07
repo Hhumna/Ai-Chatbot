@@ -1,0 +1,73 @@
+.Chat {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  height: 100%;
+  padding: 24px;
+  overflow-y: auto;
+  background: linear-gradient(135deg, #f8f9ff 0%, #e8f2ff 100%);
+}
+
+.Message {
+  max-width: 65%;
+  padding: 14px 20px;
+  border-radius: 22px;
+  font-size: 15px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.5;
+  position: relative;
+  word-wrap: break-word;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  transition: all 0.2s ease;
+}
+
+.Message[data-role="User"] {
+  align-self: flex-end;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  margin-left: auto;
+  border-bottom-right-radius: 8px;
+}
+
+.Message[data-role="Assistant"] {
+  align-self: flex-start;
+  background: white;
+  color: #2d3748;
+  margin-right: auto;
+  border-bottom-left-radius: 8px;
+  border: 1px solid #e2e8f0;
+}
+
+.Message[data-role="User"]:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 16px rgba(102, 126, 234, 0.3);
+}
+
+.Message[data-role="Assistant"]:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+.WelcomePrompt {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  text-align: center;
+  color: #6b7280;
+}
+
+.WelcomePrompt h2 {
+  font-size: 24px;
+  font-weight: 600;
+  margin: 0 0 12px 0;
+  color: #374151;
+}
+
+.WelcomePrompt p {
+  font-size: 16px;
+  margin: 0;
+  color: #6b7280;
+  line-height: 1.5;
+}
